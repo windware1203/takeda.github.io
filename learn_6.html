@@ -1,85 +1,21 @@
-<!DOCTYPE html> 
-<html>
+<!doctype html>
+<html lang="zh-Hant">
 <head>
-	<meta charset="utf-8">	
-   <script src="learn.js" async></script>
-   
-    <link rel="stylesheet" href="indexStyle.css">
-    
-	<link rel="Shortcut Icon" type="image/x-icon" href="img/home.ico" />
-	
-	
-	<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
-	
-	<link href="https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap" rel="stylesheet">
-	
-	<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
-	
-	<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&display=swap" rel="stylesheet">
-	<link rel="preconnect" href="https://fonts.gstatic.com">
-	<link href="https://fonts.googleapis.com/css2?family=Mr+De+Haviland&display=swap" rel="stylesheet"> 
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rosario:wght@600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet"> 
-    <title>InfoSec Learning</title>
-	<style>
-		footer{
-            display: block;
-            clear:both;
-            bottom: 0;
-            padding:5px;
-            text-align:center;
-            font-family: 'Noto Serif TC', serif;
-        }
-		p{
-            font-family: 'Noto Serif TC', serif;
-            font-size: 130%;
-        }
-		body{
-			margin-right:2em;
-			margin-left:2em;
-		}
-		
-	</style>
-    
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forensics | Takeda Nana</title>
+<link rel="icon" href="img/home.ico">
+<link rel="stylesheet" href="journal.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<script defer src="journal.js"></script>
+<script src="learn.js" async></script>
+
 </head>
-    
-<body style="background-color: #BCB8B1;" >
-	
-	<br><br>
-	
-    <header>
-    <div class="navbar">
-        <a href="index.html"><img src="img/logo.png" class="logo"></a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="learn.html">Learning</a></li>
-                <li><a href="game.html">InfoSec Game</a></li>                
-                <li><a href="html/about.html">About</a></li>
-            </ul>
-        </nav>
-    </div>
-    
-    </header>
-    <h1 class="title">Information Security Knowledge</h1>
-    <div id="top" class="navbar">
-        
-        <nav>
-            <ul style="text-align: right;">
-                <li class="title-a" style="width: 10%; text-align: center;">Navbar</li><br><br><br>
-                <li><a href="learn.html#P1">Plain text and Cipher text</a></li><br><br>
-                <li><a href="learn_2.html#P2">Cryptography</a></li><br><br>
-                <li><a href="learn_3.html#P3">This is password.</a></li><br><br>
-                <li><a href="learn_4.html#P4">Buffer Overflow</a></li><br><br>
-                <li><a href="learn_5.html#P5">Cross-Site Scripting</a></li><br><br>
-                <li><a href="learn_6.html#P6">Forensics</a></li><br><br>
-            </ul>
-        </nav>
-    </div>
-    <h1 id="P6" class="title-f">Forensics</h1>
-    &emsp;<a href="#top"><img src="img/caret-quare-up.png" alt=""></a>
+<body class="learning-page">
+<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="site-nav shell"><a class="brand" href="index.html">TAKEDA <small>武田奈々 · PERSONAL SITE</small></a><nav class="desktop-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="learn.html" aria-current="page">Learning</a></li><li><a href="game.html">InfoSec Game</a></li><li><a href="html/about.html">About</a></li></ul></nav><details class="mobile-nav"><summary>☰ Menu</summary><nav aria-label="Mobile navigation"><ul><li><a href="index.html">Home</a></li><li><a href="learn.html" aria-current="page">Learning</a></li><li><a href="game.html">InfoSec Game</a></li><li><a href="html/about.html">About</a></li></ul></nav></details></div></header>
+<div class="reading-progress" aria-hidden="true"><span></span></div><main id="main" class="shell course-shell"><section class="page-intro" id="top"><p class="eyebrow">学び · Learning</p><h1>Information Security</h1><p>資安學習筆記 · Information Security Knowledge</p></section><div class="course-grid"><aside class="course-sidebar"><p class="eyebrow">目次 · Contents</p><nav aria-label="Lesson navigation"><ol><li><a href="learn.html#P1"><span>01</span>Plain text and Cipher text</a></li><li><a href="learn_2.html#P2"><span>02</span>Cryptography</a></li><li><a href="learn_3.html#P3"><span>03</span>Passwords</a></li><li><a href="learn_4.html#P4"><span>04</span>Buffer Overflow</a></li><li><a href="learn_5.html#P5"><span>05</span>Cross-Site Scripting</a></li><li><a href="learn_6.html#P6" aria-current="page"><span>06</span>Forensics</a></li></ol></nav><p class="course-count">Lesson 6 of 6</p></aside><article class="lesson-content" id="P6"><div class="lesson-header"><p class="eyebrow">Lesson 06</p><h2>Forensics</h2></div><div class="legacy-content">
    
     <div class="container">
         <div class="box" style="width: 55%;">
@@ -137,16 +73,4 @@
     
     
     <br><br><br>
-	<footer>
-		<p><small>
-            <font size="5" face="serif">
-                Takeda <br><a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/tw/"><img alt="創用 CC 授權條款" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/tw/88x31.png" /><a href=""></a><br>2021
-            </font>
-		</small></p>
-		<font size="10">
-		<span style="font-family: 'Mr De Haviland', cursive;">Takeda NaNa</span>
-        </font>
-	</footer>
-    
-</body>
-</html>
+	</div><nav class="lesson-pagination" aria-label="Adjacent lessons"><a href="learn_5.html#P5" class="lesson-step"><small>Previous lesson</small>Cross-Site Scripting</a><span></span></nav></article></div></main><footer class="site-footer shell"><div class="footer-row"><span>© Takeda Nana · Since 2021</span><a rel="license" href="https://creativecommons.org/licenses/by-nc/3.0/tw/">CC BY-NC 3.0 TW</a></div></footer></body></html>
